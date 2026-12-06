@@ -3,5 +3,6 @@
     <BuildType Name="Release" />
     <Platform Name="x64" />
   </Configurations>
+  <Project Path="dl/dl.vcxproj" Id="2694bbab-7c22-d5f2-8aeb-f23e2f818aa9" />
   <Project Path="DTC/DTC.vcxproj" Id="D3304A61-5120-EBA3-798C-A4E6D9E40397" />
 </Solution>
